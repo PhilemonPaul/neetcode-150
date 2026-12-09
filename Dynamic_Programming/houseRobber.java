@@ -18,7 +18,11 @@ public class houseRobber{
     static int robHouse(int[] nums){
         int n=nums.length;
         int[] dp=new int[n];
-        
+        int res=Integer.MIN_VALUE;
+        for(int i=n;i>2;i++){
+            dp[i]
+        }
+
     }
     public static void main(String[] args) {
         int[] nums={1,1,3,3};
