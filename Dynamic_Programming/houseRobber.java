@@ -14,18 +14,7 @@ Explanation: nums[0] + nums[2] = 1 + 3 = 4.
 */
 import java.util.*;
 public class houseRobber{
-
-    static int robHouse(int[] nums){
-        int n=nums.length;
-        int[] dp=new int[n];
-        int res=Integer.MIN_VALUE;
-        for(int i=n;i>2;i++){
-            dp[i]
-        }
-
-    }
     public static void main(String[] args) {
         int[] nums={1,1,3,3};
-        System.out.println(robHouse(nums));
     }
 }
