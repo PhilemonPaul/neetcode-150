@@ -10,6 +10,8 @@ Example 1:
 Input: matrix = [[1,2,4,8],[10,11,12,13],[14,20,30,40]], target = 10
 Output: true
 
+Hint: Convert the searching from 2d array to 1d array.
+
 */
 public class matrix2d {
     static boolean find(int[][] matrix,int target){
@@ -20,8 +22,8 @@ public class matrix2d {
 
         while (left <= right) {
             int mid = left + (right - left) / 2;
-            int row = mid / m;
-            int col = mid % m;
+            int row = mid / m; // Important
+            int col = mid % m; // Important 
             if (matrix[row][col] == target)
                 return true;
             else if (matrix[row][col] < target)
